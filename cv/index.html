@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Go (Mike) · Skills CV</title>
+<link rel="canonical" href="https://greiye.github.io/skills-cv/">
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mute:#666;--card:#f5f5f5;--gain:#2e9e4f;--need:#e07b1a}
+@media print{:root{--bg:#fff;--fg:#000;--card:#f5f5f5}}
+@media screen and (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#eee;--mute:#aaa;--card:#1e1e1e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px}
+h1{margin:0 0 4px;font-size:1.6rem}
+h2{font-size:1.1rem;margin:28px 0 8px}
+p.sub{color:var(--mute);margin:0}
+ul{list-style:none;padding:0;margin:0}
+li{background:var(--card);border-left:6px solid var(--mute);border-radius:6px;padding:10px 12px;margin:6px 0}
+.gain li{border-color:var(--gain)}
+.need li{border-color:var(--need)}
+.tag{font-size:.75rem;font-weight:600;padding:2px 8px;border-radius:10px;color:#fff;margin-left:6px}
+.d{color:var(--mute);font-size:.85rem;display:block}
+.g{background:var(--gain)}.n{background:var(--need)}
+footer{color:var(--mute);font-size:.85rem;margin-top:32px}
+a{color:inherit}
+ul.p{margin-top:6px}ul.p li{background:none;border:0;padding:2px 0 2px 14px;margin:0;position:relative;font-size:.95rem}ul.p li:before{content:"–";position:absolute;left:0;color:var(--mute)}
+details.sk summary{cursor:pointer;list-style:none}details.sk summary::-webkit-details-marker{display:none}details.sk summary:after{content:"▸";float:right;color:var(--mute)}details.sk[open] summary:after{content:"▾"}.box{margin-top:8px;padding:8px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);font-size:.9rem}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Michael Go","alternateName":"Mike","url":"https://greiye.github.io/","sameAs":["https://github.com/Greiye","https://www.linkedin.com/in/michael-go-82a95a113/"],
+"knowsAbout":["Decision log and build planning","Dashboard pipeline design","Per-build analysis","Multi-LLM prototyping","Cross-platform browser deploy","Field testing across browser, exe and apk","Directing AI coding agents","Phone and PC data sync with scoped access tokens","Progressive web app and Android deployment","Retrieval-augmented generation and evaluation","CI/CD and infrastructure as code"]}
+</script>
+</head>
+<body>
+<main>
+<h1>Mike – Skills CV</h1>
+<p class="sub">A living CV for employers, reachable by QR code. It tracks skills growth and how they are applied professionally and personally.</p>
+
+<h2>Skills gained <span class="tag g">gained</span></h2>
+<ul class="gain">
+<li><details class="sk"><summary>Decision log and build planning (Artheria web app project)<span class="d">Nov 3–8, 2026</span></summary><div class="box">Notes coming soon.</div></details></li>
+<li><details class="sk"><summary>Dashboard pipeline design across Claude Projects<span class="d">Nov 3–8, 2026</span></summary><div class="box">Notes coming soon.</div></details></li>
+<li><details class="sk"><summary>Per-build analysis<span class="d">Nov 3–8, 2026</span></summary><div class="box">Notes coming soon.</div></details></li>
+<li><details class="sk"><summary>Phone and PC data sync with a scoped access token (Garage Health)<span class="d">Nov 6–8, 2026</span></summary><div class="box">Notes coming soon.</div></details></li>
+</ul>
+
+<h2>Skills in progress <span class="tag n">needed</span></h2>
+<ul class="need">
+<li><details class="sk"><summary>Build, then explain, code modules<span class="d">Started Nov 2026</span></summary><div class="box">Notes coming soon.</div></details></li>
+<li><details class="sk"><summary>Hand-build a feature without AI<span class="d">Started Nov 2026</span></summary><div class="box">Nov 20, 2026: chose not to be over-reliant on AI and edited HTML by hand, to save tokens.</div></details></li>
+<li><details class="sk"><summary>Record debug logs<span class="d">Started Nov 2026</span></summary><div class="box">Notes coming soon.</div></details></li>
+<li><details class="sk"><summary>Marketplace deployment<span class="d">Started Nov 2026</span></summary><div class="box">Notes coming soon.</div></details></li>
+<li><details class="sk"><summary>AI-driven back testing and bot testing for software hardening<span class="d">Started Nov 17, 2026</span></summary><div class="box">Notes coming soon.</div></details></li>
+<li><details class="sk"><summary>RAG system with an evaluation harness (local AI)<span class="d">Portfolio target 1 · Planned Dec 2026</span></summary><div class="box">Notes coming soon.</div></details></li>
+<li><details class="sk"><summary>CI/CD pipeline with infrastructure as code<span class="d">Portfolio target 2 · Planned Dec 2026</span></summary><div class="box">Notes coming soon.</div></details></li>
+<li><details class="sk"><summary>Debugging writeup: a non-deterministic bug<span class="d">Portfolio target 3 · Planned Dec 2026</span></summary><div class="box">Notes coming soon.</div></details></li>
+</ul>
+
+<h2>Shipped builds</h2>
+<ul>
+<li><a href="https://greiye.github.io/Artheria.ES.3D.Lore.Game/">Artheria 3D Lore Game</a></li>
+<li><a href="https://greiye.github.io/garage-health/">Garage Health</a>, a car maintenance app<span class="d">Built Nov 6–8, 2026 · AI-generated with Claude, directed by me</span>
+<ul class="p">
+<li>What it does: tracks parts, service history and inspections on a 3D model of the vehicle, and reads OBD-II data from an ELM327 adapter.</li>
+<li>Runs on any system: in the browser, as an installable PC app, and as an Android app.</li>
+<li>My part: I set the scope and priorities, reviewed and merged the changes, set up the private data repo and a fine-grained token, and confirmed that records sync between my PC and phone.</li>
+<li>Status: deployed for my own use. Not security-reviewed or hardened, so it is not ready for other users.</li>
+<li>Proof: <a href="https://github.com/Greiye/garage-health">public code repo</a> with dated commits. Build discussion is kept in Claude Projects and can be shown on request.</li>
+</ul></li>
+<li><a href="https://greiye.github.io/meditation-pulse/">Meditation Pulse</a></li>
+</ul>
+
+<h2>Process</h2>
+<ul>
+<li>Tailored app ideas</li>
+<li>Multi-LLM prototyping</li>
+<li>Iterative commits and PRs</li>
+<li>Cross-platform browser deploy</li>
+<li>Small low-poly files</li>
+<li>Field testing across browser, exe and apk</li>
+<li>Screenshots for CV</li>
+</ul>
+
+<footer><a href="cv.pdf">Download PDF</a> · Updated Dec 13, 2026 · GitHub: <a href="https://github.com/Greiye">github.com/Greiye</a></footer>
+</main>
+</body>
+</html>
