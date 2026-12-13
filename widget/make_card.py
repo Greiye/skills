@@ -3,7 +3,7 @@ import json, html, pathlib
 here = pathlib.Path(__file__).parent
 d = json.loads((here.parent / "skills.json").read_text())
 pub = set(d.get("visibility", {}).get("public", ["technical"]))
-rows = [s for s in d["skills"] if s["category"] in pub and s["status"] != "planned"]
+rows = [s for s in d["skills"] if (s["category"] in pub or s.get("public")) and s["status"] != "planned"]
 rows.sort(key=lambda s: -(s["level"] or 0))
 W, ROW, TOP, LX, BX, SEG = 480, 22, 56, 16, 300, 30
 H = TOP + ROW * len(rows) + 28

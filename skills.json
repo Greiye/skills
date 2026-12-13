@@ -5,8 +5,15 @@
  "scale": "rubric.md (1-5, evidence-gated)",
  "visibility": {
   "public": [
-   "technical"
-  ]
+   "technical",
+   "mental",
+   "fitness",
+   "social"
+  ],
+  "private": [
+   "financial"
+  ],
+  "note": "Financial skills are never published."
  },
  "skills": [
   {
@@ -320,6 +327,870 @@
      "month": "2026-11",
      "level": 1,
      "claimed_level": null
+    }
+   ]
+  },
+  {
+   "id": "learning-agility",
+   "skill": "Learning agility",
+   "category": "mental",
+   "level": null,
+   "claimed_level": 4,
+   "estimate_1_10": 7,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 4
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "WGU assessment",
+     "how": "Score on each course pre-assessment, then the objective assessment.",
+     "unit": "%",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "meta-cognition",
+   "skill": "Meta-cognition",
+   "category": "mental",
+   "level": null,
+   "claimed_level": 4,
+   "estimate_1_10": 7,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 4
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Predict-then-test",
+     "how": "Predict your score before each test above; record the gap.",
+     "unit": "abs. error",
+     "higher_is_better": false
+    }
+   ]
+  },
+  {
+   "id": "stress-composure",
+   "skill": "Stress / composure",
+   "category": "mental",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 6,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Timed exam under pressure",
+     "how": "Any timed test above; log heart rate or a 1-5 calm rating alongside the score.",
+     "unit": "score",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "problem-decomposition",
+   "skill": "Problem decomposition",
+   "category": "mental",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 6,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Spec-to-plan drill",
+     "how": "Given a 1-paragraph app spec, write a task breakdown in 15 min, no AI; grade against a checklist.",
+     "unit": "checklist items hit",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "iteration",
+   "skill": "Iteration / persistence",
+   "category": "mental",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 6,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Kata retry",
+     "how": "Re-run a failed kata a week later; record attempts to pass.",
+     "unit": "attempts",
+     "higher_is_better": false
+    }
+   ]
+  },
+  {
+   "id": "mindfulness",
+   "skill": "Mindfulness practice",
+   "category": "mental",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 5,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Sit duration",
+     "how": "Unguided sit length before first lost focus.",
+     "unit": "minutes",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "systems-thinking",
+   "skill": "Systems thinking",
+   "category": "mental",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 5,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Architecture sketch",
+     "how": "Draw data flow of one of your apps from memory in 15 min; compare with the code.",
+     "unit": "components correct",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "decisions-uncertainty",
+   "skill": "Decisions under uncertainty",
+   "category": "mental",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 5,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Calibration quiz",
+     "how": "20 trivia questions with a confidence %; score with Brier score.",
+     "unit": "Brier score",
+     "higher_is_better": false
+    }
+   ]
+  },
+  {
+   "id": "documentation",
+   "skill": "Documentation discipline",
+   "category": "mental",
+   "level": null,
+   "claimed_level": 2,
+   "estimate_1_10": 4,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 2
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Debug log drill",
+     "how": "Fix one real bug and write symptom/cause/fix/time before asking AI. Score: fields complete.",
+     "unit": "fields of 4",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "focus",
+   "skill": "Focus / deep work",
+   "category": "mental",
+   "level": null,
+   "claimed_level": 2,
+   "estimate_1_10": 3,
+   "status": "active",
+   "evidence": [
+    {
+     "date": "2026-11-11",
+     "type": "test",
+     "provenance": "self-reported",
+     "test_name": "Deep-work block",
+     "score": 10,
+     "ai_allowed": false,
+     "note": "Baseline from inventory (10 min max)"
+    }
+   ],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 2,
+     "test_score": 10
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Deep-work block",
+     "how": "Timer on, phone away, one task; stop at first switch. Record minutes.",
+     "unit": "minutes",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "recall-no-ai",
+   "skill": "Recall without AI",
+   "category": "mental",
+   "level": null,
+   "claimed_level": 2,
+   "estimate_1_10": 3,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 2
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "No-AI coding kata",
+     "how": "One Exercism/Codewars kata in JS, no AI or search, 30 min cap. Record pass/fail tests.",
+     "unit": "% tests passed",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "combat-sports",
+   "skill": "Combat sports",
+   "category": "fitness",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 6,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Sparring / competition record",
+     "how": "Date, opponent level, result; coach or gym sign-off",
+     "unit": "result",
+     "higher_is_better": true
+    },
+    {
+     "test_name": "Technique video",
+     "how": "Dated pad or bag round, same combo each quarter",
+     "unit": "video",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "bodyweight-strength",
+   "skill": "Bodyweight strength",
+   "category": "fitness",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 6,
+   "status": "active",
+   "evidence": [
+    {
+     "date": "2026-11-11",
+     "type": "test",
+     "provenance": "self-reported",
+     "test_name": "Max push-ups",
+     "score": 60,
+     "ai_allowed": false,
+     "note": "Baseline from inventory (60+ reported)"
+    },
+    {
+     "date": "2026-11-11",
+     "type": "test",
+     "provenance": "self-reported",
+     "test_name": "Max pull-ups",
+     "score": 9,
+     "ai_allowed": false,
+     "note": "Baseline from inventory (9 slow reported)"
+    }
+   ],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3,
+     "test_score": 9
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Max push-ups",
+     "how": "One set, full range, video from side",
+     "unit": "reps",
+     "higher_is_better": true
+    },
+    {
+     "test_name": "Max pull-ups",
+     "how": "Dead hang start, chin over bar, video",
+     "unit": "reps",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "barbell-strength",
+   "skill": "Barbell strength",
+   "category": "fitness",
+   "level": null,
+   "claimed_level": 2,
+   "estimate_1_10": 4,
+   "status": "active",
+   "evidence": [
+    {
+     "date": "2026-11-11",
+     "type": "test",
+     "provenance": "self-reported",
+     "test_name": "Bench 1RM / 3RM",
+     "score": 145,
+     "ai_allowed": false,
+     "note": "Baseline from inventory (lb)"
+    },
+    {
+     "date": "2026-11-11",
+     "type": "test",
+     "provenance": "self-reported",
+     "test_name": "Squat 1RM / 3RM",
+     "score": 180,
+     "ai_allowed": false,
+     "note": "Baseline from inventory (lb)"
+    },
+    {
+     "date": "2026-11-11",
+     "type": "test",
+     "provenance": "self-reported",
+     "test_name": "Deadlift 1RM / 3RM",
+     "score": 270,
+     "ai_allowed": false,
+     "note": "Baseline from inventory (lb, 270+)"
+    }
+   ],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 2,
+     "test_score": 270
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Bench 1RM / 3RM",
+     "how": "Logged in tracker; video of top set",
+     "unit": "lb",
+     "higher_is_better": true
+    },
+    {
+     "test_name": "Squat 1RM / 3RM",
+     "how": "Depth visible on video",
+     "unit": "lb",
+     "higher_is_better": true
+    },
+    {
+     "test_name": "Deadlift 1RM / 3RM",
+     "how": "Video of top set",
+     "unit": "lb",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "sleep-recovery",
+   "skill": "Sleep / recovery",
+   "category": "fitness",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 5,
+   "status": "active",
+   "evidence": [
+    {
+     "date": "2026-11-11",
+     "type": "test",
+     "provenance": "self-reported",
+     "test_name": "Sleep average",
+     "score": 7,
+     "ai_allowed": false,
+     "note": "Baseline from inventory (7 h/night)"
+    }
+   ],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3,
+     "test_score": 7
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Sleep average",
+     "how": "14-day average from watch or log",
+     "unit": "hours",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "fitness-tracking",
+   "skill": "Tracking / data",
+   "category": "fitness",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 5,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Log completeness",
+     "how": "% of sessions logged last 4 weeks",
+     "unit": "%",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "consistency",
+   "skill": "Consistency / habit",
+   "category": "fitness",
+   "level": null,
+   "claimed_level": 2,
+   "estimate_1_10": 4,
+   "status": "active",
+   "evidence": [
+    {
+     "date": "2026-11-11",
+     "type": "test",
+     "provenance": "self-reported",
+     "test_name": "Sessions per week",
+     "score": 2,
+     "ai_allowed": false,
+     "note": "Baseline from inventory (2x/week)"
+    }
+   ],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 2,
+     "test_score": 2
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Sessions per week",
+     "how": "Count from workout log, 4-week average",
+     "unit": "sessions/week",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "cardio",
+   "skill": "Cardio / endurance",
+   "category": "fitness",
+   "level": null,
+   "claimed_level": 2,
+   "estimate_1_10": 3,
+   "status": "active",
+   "evidence": [
+    {
+     "date": "2026-11-11",
+     "type": "test",
+     "provenance": "self-reported",
+     "test_name": "Mile run",
+     "score": 10.25,
+     "ai_allowed": false,
+     "note": "Baseline from inventory (10:15)",
+     "higher_is_better": false
+    }
+   ],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 2,
+     "test_score": 10.25
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Mile run",
+     "how": "Watch or app GPS export",
+     "unit": "minutes",
+     "higher_is_better": false
+    }
+   ]
+  },
+  {
+   "id": "nutrition",
+   "skill": "Nutrition",
+   "category": "fitness",
+   "level": null,
+   "claimed_level": 2,
+   "estimate_1_10": 3,
+   "status": "active",
+   "evidence": [
+    {
+     "date": "2026-11-11",
+     "type": "test",
+     "provenance": "self-reported",
+     "test_name": "Daily protein",
+     "score": 50,
+     "ai_allowed": false,
+     "note": "Baseline from inventory (50 g, morning only)"
+    }
+   ],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 2,
+     "test_score": 50
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Daily protein",
+     "how": "7-day average from a food log",
+     "unit": "g/day",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "mobility",
+   "skill": "Mobility / flexibility",
+   "category": "fitness",
+   "level": null,
+   "claimed_level": 1,
+   "estimate_1_10": 2,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 1
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Sit-and-reach / deep squat hold",
+     "how": "Same setup each retest, photo",
+     "unit": "cm or seconds",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "enduser-comms",
+   "skill": "Customer / end-user comms",
+   "category": "social",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 5,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Support log feedback",
+     "how": "Ticket closed + user rating 1-5",
+     "unit": "avg rating",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "reliability",
+   "skill": "Professional reliability",
+   "category": "social",
+   "level": null,
+   "claimed_level": 3,
+   "estimate_1_10": 5,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 3
+    }
+   ]
+  },
+  {
+   "id": "tech-writing",
+   "skill": "Technical writing / docs",
+   "category": "social",
+   "level": null,
+   "claimed_level": 2,
+   "estimate_1_10": 3,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 2
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Doc review",
+     "how": "Someone follows your how-to without help: pass/fail",
+     "unit": "pass rate",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "requirements",
+   "skill": "Requirements gathering",
+   "category": "social",
+   "level": null,
+   "claimed_level": 2,
+   "estimate_1_10": 3,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 2
+    }
+   ]
+  },
+  {
+   "id": "presenting",
+   "skill": "Presenting / demoing",
+   "category": "social",
+   "level": null,
+   "claimed_level": 1,
+   "estimate_1_10": 2,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 1
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Recorded demo",
+     "how": "5-min demo of a build; rate 1-5 with a rubric, or peer rating",
+     "unit": "rating",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "collaboration",
+   "skill": "Team collaboration",
+   "category": "social",
+   "level": null,
+   "claimed_level": 2,
+   "estimate_1_10": 3,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 2
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Peer feedback",
+     "how": "1-5 rating from a teammate or collaborator",
+     "unit": "rating",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "stakeholder-mgmt",
+   "skill": "Stakeholder management",
+   "category": "social",
+   "level": null,
+   "claimed_level": 1,
+   "estimate_1_10": 1,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 1
+    }
+   ]
+  },
+  {
+   "id": "conflict",
+   "skill": "Conflict resolution",
+   "category": "social",
+   "level": null,
+   "claimed_level": 2,
+   "estimate_1_10": 3,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 2
+    }
+   ]
+  },
+  {
+   "id": "networking",
+   "skill": "Professional networking",
+   "category": "social",
+   "level": null,
+   "claimed_level": 1,
+   "estimate_1_10": 2,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 1
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "New contacts",
+     "how": "Industry contacts made per month (meetups, LinkedIn)",
+     "unit": "count",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "mentoring",
+   "skill": "Mentoring / teaching",
+   "category": "social",
+   "level": null,
+   "claimed_level": 1,
+   "estimate_1_10": 2,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 1
+    }
+   ]
+  },
+  {
+   "id": "negotiation",
+   "skill": "Negotiation",
+   "category": "social",
+   "level": null,
+   "claimed_level": 1,
+   "estimate_1_10": 1,
+   "status": "active",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-11",
+     "level": null,
+     "claimed_level": 1
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Negotiation outcome",
+     "how": "Any negotiated price or term vs ask",
+     "unit": "% saved",
+     "higher_is_better": true
     }
    ]
   }

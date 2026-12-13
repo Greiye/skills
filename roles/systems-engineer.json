@@ -1,0 +1,99 @@
+{
+ "role": "Systems engineer",
+ "target_date": "2027-09",
+ "note": "Target levels on the 1-5 rubric for an entry-level systems engineer role.",
+ "skills": [
+  {
+   "id": "cicd-iac",
+   "target": 3,
+   "why": "Automated build/deploy and infrastructure as code are core daily work"
+  },
+  {
+   "id": "debug-writeup",
+   "target": 3,
+   "why": "Root-cause analysis written up for others"
+  },
+  {
+   "id": "hardware-diag",
+   "target": 3,
+   "why": "Hands-on troubleshooting across hardware and OS"
+  },
+  {
+   "id": "ai-hardening-tests",
+   "target": 2,
+   "why": "Testing and hardening before release"
+  },
+  {
+   "id": "token-sync",
+   "target": 3,
+   "why": "Auth, tokens and data sync between systems"
+  },
+  {
+   "id": "dashboard-pipeline",
+   "target": 3,
+   "why": "Monitoring and data pipelines"
+  },
+  {
+   "id": "hand-edit-html",
+   "target": 3,
+   "why": "Working without AI in an interview or outage"
+  },
+  {
+   "id": "systems-thinking",
+   "target": 4,
+   "why": "Reasoning about whole systems and failure modes"
+  },
+  {
+   "id": "problem-decomposition",
+   "target": 4,
+   "why": "Breaking incidents and projects into steps"
+  },
+  {
+   "id": "documentation",
+   "target": 4,
+   "why": "Runbooks, tickets and postmortems"
+  },
+  {
+   "id": "focus",
+   "target": 3,
+   "why": "45-90 minute deep-work blocks"
+  },
+  {
+   "id": "tech-writing",
+   "target": 3,
+   "why": "Docs someone else can follow"
+  },
+  {
+   "id": "enduser-comms",
+   "target": 3,
+   "why": "Support and stakeholder updates"
+  },
+  {
+   "id": "stakeholder-mgmt",
+   "target": 2,
+   "why": "Managing expectations on changes and outages"
+  }
+ ],
+ "untracked": [
+  {
+   "skill": "Linux administration (users, services, logs, permissions)",
+   "target": 3
+  },
+  {
+   "skill": "Networking (TCP/IP, DNS, DHCP, subnets, firewalls)",
+   "target": 3
+  },
+  {
+   "skill": "Scripting and automation (PowerShell, Bash, Python)",
+   "target": 3
+  },
+  {
+   "skill": "Cloud basics (one provider: compute, storage, IAM)",
+   "target": 2
+  },
+  {
+   "skill": "Monitoring and incident response",
+   "target": 2
+  }
+ ]
+}

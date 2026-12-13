@@ -1,0 +1,18 @@
+{
+ "_note": "MikeStudyApp course code -> skills.json id. Unmapped courses are reported, not imported. Edit freely.",
+ "CICD": "cicd-iac",
+ "AIEV": "rag-evals",
+ "TEST": "ai-hardening-tests",
+ "ELEC": "hardware-diag",
+ "EMBED": "hardware-diag",
+ "KETO": "nutrition",
+ "C955": "learning-agility",
+ "D335": "learning-agility",
+ "C949": "learning-agility",
+ "D427": "learning-agility",
+ "D280": "learning-agility",
+ "D326": "learning-agility",
+ "D279": "learning-agility",
+ "D479": "learning-agility",
+ "D286": "learning-agility"
+}
