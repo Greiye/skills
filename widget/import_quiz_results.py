@@ -27,11 +27,15 @@ for r in rows:
     if r.get("timed_minutes"): e["timed_minutes"] = float(r["timed_minutes"])
     if r.get("link"): e["link"] = r["link"]
     s = by_id[sid]
+    hib = next((t.get("higher_is_better", True) for t in s.get("tests", []) if t.get("test_name") == e["test_name"]), True)
+    if not hib: e["higher_is_better"] = False
     if any(x.get("type") == "test" and x.get("test_name") == e["test_name"] and x["date"] == e["date"] and x.get("score") == e["score"] for x in s["evidence"]):
         skipped += 1; continue
     s["evidence"].append(e); added += 1
     m = e["date"][:7]; h = next((x for x in s["history"] if x["month"] == m), None)
     if h is None: h = {"month": m, "level": s["level"], "claimed_level": s["claimed_level"]}; s["history"].append(h); s["history"].sort(key=lambda x: x["month"])
-    if not e["ai_allowed"]: h["test_score"] = max(h.get("test_score") or e["score"], e["score"])
+    if not e["ai_allowed"]:  # best score this month; "best" is the lowest when lower is better
+        cur = h.get("test_score")
+        h["test_score"] = e["score"] if cur is None else (max if hib else min)(cur, e["score"])
 print(f"added {added}, skipped {skipped} duplicates"); [print("!", p) for p in problems]
 if not a.dry_run: pathlib.Path(a.skills).write_text(json.dumps(d, indent=1, ensure_ascii=False))

@@ -1,6 +1,6 @@
 # Gap report: Systems engineer
 
-Target date 2027-09. Generated 2026-12-13 from skills.json and the role profile.
+Target date 2027-09. Generated 2026-12-16 from skills.json and the role profile.
 
 **Readiness: 11%** (6 of 56 target levels verified, untracked skills count as 0).
 
@@ -14,6 +14,9 @@ Target date 2027-09. Generated 2026-12-13 from skills.json and the role profile.
 | Focus / deep work | 0 | 2 | 3 | 3 | 45-90 minute deep-work blocks | Deep-work block |
 | Technical writing / docs | 0 | 2 | 3 | 3 | Docs someone else can follow | Doc review |
 | Customer / end-user comms | 0 | 3 | 3 | 3 | Support and stakeholder updates | Support log feedback |
+| Linux administration (users, services, logs, permissions) | 0 | 0 | 3 | 3 | Day-to-day server work: users, systemd services, journald logs, file permissions | Linux admin drill |
+| Networking (TCP/IP, DNS, DHCP, subnets, firewalls) | 0 | 0 | 3 | 3 | Diagnosing connectivity, DNS and firewall issues is daily support work | Subnetting and troubleshooting quiz |
+| Scripting and automation (PowerShell, Bash, Python) | 0 | 0 | 3 | 3 | Automating repeat admin tasks instead of doing them by hand | Automation kata |
 | Hardware diagnostics and repair (auto, PC, FPV) | 1 | 0 | 3 | 2 | Hands-on troubleshooting across hardware and OS | dated proof at level 2 (see rubric) |
 | AI-driven back/bot testing for software hardening | 0 | 0 | 2 | 2 | Testing and hardening before release | dated proof at level 1 (see rubric) |
 | Hand-build or hand-edit without AI | 1 | 0 | 3 | 2 | Working without AI in an interview or outage | dated proof at level 2 (see rubric) |
@@ -23,8 +26,5 @@ Target date 2027-09. Generated 2026-12-13 from skills.json and the role profile.
 
 ## Needed but not tracked yet
 
-- Linux administration (users, services, logs, permissions) (target 3)
-- Networking (TCP/IP, DNS, DHCP, subnets, firewalls) (target 3)
-- Scripting and automation (PowerShell, Bash, Python) (target 3)
 - Cloud basics (one provider: compute, storage, IAM) (target 2)
 - Monitoring and incident response (target 2)

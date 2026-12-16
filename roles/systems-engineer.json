@@ -72,21 +72,24 @@
    "id": "stakeholder-mgmt",
    "target": 2,
    "why": "Managing expectations on changes and outages"
+  },
+  {
+   "id": "linux-admin",
+   "target": 3,
+   "why": "Day-to-day server work: users, systemd services, journald logs, file permissions"
+  },
+  {
+   "id": "networking-tcpip",
+   "target": 3,
+   "why": "Diagnosing connectivity, DNS and firewall issues is daily support work"
+  },
+  {
+   "id": "scripting-automation",
+   "target": 3,
+   "why": "Automating repeat admin tasks instead of doing them by hand"
   }
  ],
  "untracked": [
-  {
-   "skill": "Linux administration (users, services, logs, permissions)",
-   "target": 3
-  },
-  {
-   "skill": "Networking (TCP/IP, DNS, DHCP, subnets, firewalls)",
-   "target": 3
-  },
-  {
-   "skill": "Scripting and automation (PowerShell, Bash, Python)",
-   "target": 3
-  },
   {
    "skill": "Cloud basics (one provider: compute, storage, IAM)",
    "target": 2

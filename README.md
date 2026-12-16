@@ -8,7 +8,9 @@ Evidence-backed skill levels across technical, mental, fitness and social areas,
 - `technical.md`, `mental.md`, `fitness.md`: plain-text inventories
 - `widget/`: card builders, gap report, and importers for quiz results and GitHub commits
 - `cv/`: copy of the skills CV page, live at https://greiye.github.io/skills-cv/
-- A GitHub Action rebuilds the cards and gap report on each change, imports commit evidence monthly, and tags a snapshot each quarter (`skills-YYYY-Qn`)
+- `tests/`: pytest tests for every script in `widget/` plus checks on the published data (schema, no financial skills, role ids that exist). Run with `pip install -r requirements-dev.txt && python -m pytest`
+- A GitHub Action rebuilds the cards and gap report on each change once the tests pass, imports commit evidence monthly, and tags a snapshot each quarter (`skills-YYYY-Qn`)
+- Pull requests run the tests only; nothing is committed or pushed from a pull request
 
 ![Skills card](widget/skills-card.svg)
 

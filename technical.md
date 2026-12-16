@@ -12,6 +12,9 @@ Scale 1 (layman) to 10 (expert). Ratings are ESTIMATES; unrated until evidence e
 | CI/CD pipeline with infrastructure as code | unrated | Added Dec 13, 2026 from Interest Map. Priority track portfolio 2; not started. |
 | Non-deterministic debugging writeup | unrated | Added Dec 13, 2026 from Interest Map. Priority track portfolio 3 (writeup). Ties to CV "Record debug logs". |
 | Hardware diagnostics and repair (auto, PC builds, FPV) | unrated | Added Dec 13, 2026 from Interest Map. 2002 Mustang V6 diagnostics, valve cover gasket, transmission replacement, PC builds. Needs dated proof. |
+| Linux administration (users, services, logs, permissions) | unrated | Added Dec 16, 2026 from the systems engineer gap report. Planned; target level 3. Test: Linux admin drill. |
+| Networking (TCP/IP, DNS, DHCP, subnets, firewalls) | unrated | Added Dec 16, 2026 from the systems engineer gap report. Planned; target level 3. Test: subnetting and troubleshooting quiz. |
+| Scripting and automation (PowerShell, Bash, Python) | unrated | Added Dec 16, 2026 from the systems engineer gap report. Planned; target level 3. Test: automation kata. |
 
 ## Changelog
 - v0: Added AI-driven back/bot testing for hardening.
@@ -19,3 +22,4 @@ Scale 1 (layman) to 10 (expert). Ratings are ESTIMATES; unrated until evidence e
 - 2026-12-01: Added GitHub QR code redesign (shipped) and Google Maps API integration (unfinished).
 - 2026-12-01: Added Nov 20 decision to hand-edit HTML instead of over-relying on AI (token saving).
 - 2026-12-13: Added priority track (RAG + evals, CI/CD + IaC, debugging writeup) and hardware diagnostics from Interest Map. See interests.md.
+- 2026-12-16: Added Linux administration, networking and scripting as tracked (planned) skills; they were listed as untracked in the systems engineer gap report.
