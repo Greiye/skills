@@ -6,10 +6,10 @@ skills_p = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else here.parent / "sk
 out_p = pathlib.Path(sys.argv[3]) if len(sys.argv) > 3 else role_p.with_name(role_p.stem + "-gap.md")
 role, d = json.loads(role_p.read_text()), json.loads(skills_p.read_text())
 by = {s["id"]: s for s in d["skills"]}
-rows, have, need = [], 0, 0
+rows, have, need, missing = [], 0, 0, []
 for r in role["skills"]:
     s = by.get(r["id"])
-    if not s: continue
+    if not s: missing.append(r); need += r["target"]; continue  # unknown id: counts as 0, listed below
     lv, cl, t = s.get("level") or 0, s.get("claimed_level") or 0, r["target"]
     have += min(lv, t); need += t
     nxt = (s.get("tests") or [{}])[0].get("test_name") or ("dated proof at level %d (see rubric)" % (lv + 1))
@@ -21,6 +21,7 @@ L = [f"# Gap report: {role['role']}", "", f"Target date {role.get('target_date',
      f"**Readiness: {pct}%** ({have} of {need} target levels verified, untracked skills count as 0).", "",
      "| Skill | Verified | Self-estimate | Target | Gap | Why it matters | Next evidence |", "|---|---|---|---|---|---|---|"]
 L += [f"| {n} | {lv} | {cl} | {t} | {max(g,0)} | {w} | {x} |" for g, n, lv, cl, t, w, x in rows]
-if role.get("untracked"):
-    L += ["", "## Needed but not tracked yet", ""] + [f"- {u['skill']} (target {u['target']})" for u in role["untracked"]]
+if role.get("untracked") or missing:
+    L += ["", "## Needed but not tracked yet", ""] + [f"- {u['skill']} (target {u['target']})" for u in role.get("untracked", [])]
+    L += [f"- {m['id']} (target {m['target']}, id not found in skills.json)" for m in missing]
 out_p.write_text("\n".join(L) + "\n"); print(out_p, pct, "%")

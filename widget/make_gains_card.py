@@ -1,9 +1,10 @@
 """Build gains-card.svg: baseline -> latest score per skill, from type=test evidence in skills.json.
-Usage: python make_gains_card.py [skills.json] [out.svg]"""
+Usage: python make_gains_card.py [skills.json] [out.svg] [--all]"""
 import json, html, sys, pathlib
 here = pathlib.Path(__file__).parent
-src = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else here.parent / "skills.json"
-out = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else here / "gains-card.svg"
+pos = [x for x in sys.argv[1:] if not x.startswith("--")]  # so --all is not read as a path
+src = pathlib.Path(pos[0]) if len(pos) > 0 else here.parent / "skills.json"
+out = pathlib.Path(pos[1]) if len(pos) > 1 else here / "gains-card.svg"
 d = json.loads(src.read_text())
 rows = []
 pub = set(d.get("visibility", {}).get("public", ["technical"]))
@@ -16,7 +17,7 @@ for s in d["skills"]:
     for name, es in by.items():
         es.sort(key=lambda e: e["date"])
         a, b = es[0], es[-1]
-        hib = a.get("higher_is_better", True)
+        hib = a.get("higher_is_better", next((t.get("higher_is_better", True) for t in s.get("tests", []) if t.get("test_name") == name), True))
         better = (b["score"] - a["score"]) * (1 if hib else -1)
         rows.append((s["skill"], name, a, b, better))
 W, ROW, TOP = 480, 34, 56

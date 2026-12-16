@@ -1,7 +1,7 @@
 {
  "$schema": "./skills.schema.json",
  "version": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-16",
  "scale": "rubric.md (1-5, evidence-gated)",
  "visibility": {
   "public": [
@@ -1190,6 +1190,81 @@
      "test_name": "Negotiation outcome",
      "how": "Any negotiated price or term vs ask",
      "unit": "% saved",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "linux-admin",
+   "skill": "Linux administration (users, services, logs, permissions)",
+   "category": "technical",
+   "level": null,
+   "claimed_level": null,
+   "estimate_1_10": null,
+   "status": "planned",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-12",
+     "level": null,
+     "claimed_level": null
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Linux admin drill",
+     "how": "Fresh VM, no AI, 30 min: add a user and group, set file permissions, write and enable a systemd unit, find its failure in journalctl. Score: tasks done of 4.",
+     "unit": "tasks of 4",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "networking-tcpip",
+   "skill": "Networking (TCP/IP, DNS, DHCP, subnets, firewalls)",
+   "category": "technical",
+   "level": null,
+   "claimed_level": null,
+   "estimate_1_10": null,
+   "status": "planned",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-12",
+     "level": null,
+     "claimed_level": null
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Subnetting and troubleshooting quiz",
+     "how": "20 no-AI questions, 20 min: subnet math, DNS lookups, DHCP lease steps, firewall rule reading. Score % correct.",
+     "unit": "%",
+     "higher_is_better": true
+    }
+   ]
+  },
+  {
+   "id": "scripting-automation",
+   "skill": "Scripting and automation (PowerShell, Bash, Python)",
+   "category": "technical",
+   "level": null,
+   "claimed_level": null,
+   "estimate_1_10": null,
+   "status": "planned",
+   "evidence": [],
+   "history": [
+    {
+     "month": "2026-12",
+     "level": null,
+     "claimed_level": null
+    }
+   ],
+   "tests": [
+    {
+     "test_name": "Automation kata",
+     "how": "No AI, 30 min: write a Bash or Python script that parses a log, counts errors per hour and exits non-zero over a threshold. Score: hidden test cases passed.",
+     "unit": "% tests passed",
      "higher_is_better": true
     }
    ]
