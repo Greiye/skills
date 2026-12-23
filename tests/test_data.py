@@ -20,9 +20,25 @@ def test_matches_schema():
     assert not errors, "\n".join(f"{list(e.path)}: {e.message}" for e in errors[:20])
 
 
-def test_no_financial_skills_published():
+# Private forever: financial skills, and anything marked "public": false (IQ / cognitive test data).
+PRIVATE_IDS = {"cognitive-ability", "fluid-reasoning", "quantitative-reasoning"}
+PRIVATE_TEXT = re.compile(r"\bIQ\b|CAT-II|CognitiveMetrics|cognitive-ability|fluid-reasoning|quantitative-reasoning")
+
+
+def test_private_no_financial_skills_published():
     assert not [s["id"] for s in SKILLS["skills"] if s["category"] == "financial"]
     assert "financial" not in SKILLS.get("visibility", {}).get("public", [])
+
+
+def test_private_no_skill_marked_never_public():
+    assert not [s["id"] for s in SKILLS["skills"] if s.get("public") is False or s["id"] in PRIVATE_IDS]
+
+
+def test_private_no_iq_data_in_repo_files():
+    files = [p for p in ROOT.rglob("*") if p.is_file() and p.suffix in {".json", ".md", ".svg", ".html", ".csv"}
+             and ".git" not in p.parts and p.name != "skills.schema.json"]
+    hits = [str(p.relative_to(ROOT)) for p in files if PRIVATE_TEXT.search(p.read_text(errors="ignore"))]
+    assert not hits, f"IQ data must stay private: {hits}"
 
 
 def test_ids_unique():

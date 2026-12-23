@@ -163,6 +163,14 @@
           "number",
           "null"
          ]
+        },
+        "confidence": {
+         "enum": [
+          "low",
+          "medium",
+          "high"
+         ],
+         "description": "Trust in this result (e.g. low for an online or self-flagged test)"
         }
        },
        "allOf": [
@@ -247,7 +255,11 @@
      "public": {
       "type": "boolean",
       "default": false,
-      "description": "Per-skill override: publish this skill even if its category is private"
+      "description": "Per-skill override. true: publish even if the category is private. false: never publish anywhere (e.g. IQ data); the public repo's guard rejects it."
+     },
+     "private_reason": {
+      "type": "string",
+      "description": "Why a skill with public=false stays private"
      }
     }
    }

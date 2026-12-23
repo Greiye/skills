@@ -49,15 +49,8 @@ jobs:
           cache-dependency-path: requirements-dev.txt
       - run: pip install -r requirements-dev.txt
 
-      - name: Keep finances out
-        run: |
-          python -I - <<'PY'
-          import json, sys
-          d = json.load(open("skills.json"))
-          bad = [s["id"] for s in d["skills"] if s["category"] == "financial"]
-          if bad or "financial" in d.get("visibility", {}).get("public", []):
-              sys.exit("Financial skills must not be in this public repo: " + ", ".join(bad))
-          PY
+      - name: Keep finances and IQ data out
+        run: python -m pytest tests/test_data.py -k "private"
 
       - name: Import GitHub commits as evidence (monthly or manual)
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 9 1 * *'
